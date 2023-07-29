@@ -10,9 +10,9 @@
 8. [Tables](#tables)
 9. [Rules](#rules)
 
----
+-------
 
-## Introduction <a name="introduction"></a>
+## Introduction <a id="introduction"></a>
 
 Welcome to the Markdown Guide! This guide will teach you the basics of Markdown, a lightweight markup language that allows you to write plain text and convert it into formatted documents easily.
 
@@ -49,7 +49,7 @@ You can create links to websites or other sections within the document:
 - [Markdown Guide](https://example.com/markdown-guide)
 - [Jump to Introduction](#introduction)
 
-## Images <a name="images"></a>
+## Images <a id="images"></a>
 
 You can also embed images using Markdown:
 
@@ -59,6 +59,6 @@ You can also embed images using Markdown:
 
 To display code inline, use backticks \`like this\`. For code blocks, wrap the code with triple backticks:
 
-```python
+```
 def greet(name):
     print("Hello, " + name + "!")

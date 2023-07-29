@@ -11,6 +11,7 @@
 9. [Rules](#rules)
 
 -------
+***
 
 ## Introduction <a id="introduction"></a>
 
